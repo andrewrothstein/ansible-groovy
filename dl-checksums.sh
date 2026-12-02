@@ -17,6 +17,6 @@ dl () {
     printf "  '%s': sha256:%s\n" "$ver" "$sum"
 }
 
-for v in "${@:-6.0.0}"; do
+for v in "${@:-6.0.1}"; do
     dl "$v"
 done
