@@ -1,5 +1,5 @@
 ---
-groovy_ver: 6.0.1
+groovy_ver: 6.0.2
 groovy_mirror: https://downloads.apache.org/groovy
 groovy_parent_install_dir: /usr/local
 groovy_checksums:
@@ -91,3 +91,5 @@ groovy_checksums:
   '6.0.0': sha256:54ab1a877f01da2ed16ed43c1ed7a8d6c36b122714c6959712700e89e6efde7c
   # https://downloads.apache.org/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip.sha256
   '6.0.1': sha256:aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881
+  # https://downloads.apache.org/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip.sha256
+  '6.0.2': sha256:b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2
